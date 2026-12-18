@@ -1,0 +1,24 @@
+package com.example.demo.repositories;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+
+import org.springframework.stereotype.Repository;
+
+import com.example.demo.Schema.Todo;
+
+@Repository
+public class TodoRepository {
+    private List<Todo> todos = new ArrayList<>(
+        Arrays.asList(
+            new Todo("1", "Learn Spring Boot"),
+            new Todo("2", "Build a REST API"),
+            new Todo("3", "Write unit tests")
+        )
+    );
+
+    public List<Todo> getAllTodos() {
+        return todos;
+    }
+}
