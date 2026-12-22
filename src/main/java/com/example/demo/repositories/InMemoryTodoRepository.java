@@ -6,10 +6,10 @@ import java.util.List;
 
 import org.springframework.stereotype.Repository;
 
-import com.example.demo.Schema.Todo;
+import com.example.demo.schema.Todo;
 
 @Repository
-public class TodoRepository {
+public class InMemoryTodoRepository implements ITodoRepository {
     private List<Todo> todos = new ArrayList<>(
         Arrays.asList(
             new Todo("1", "Learn Spring Boot"),

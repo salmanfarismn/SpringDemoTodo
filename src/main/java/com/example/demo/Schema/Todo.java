@@ -1,4 +1,4 @@
-package com.example.demo.Schema;
+package com.example.demo.schema;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
