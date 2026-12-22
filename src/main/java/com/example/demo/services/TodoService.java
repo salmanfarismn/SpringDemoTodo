@@ -14,15 +14,15 @@ import lombok.AllArgsConstructor;
 // import lombok.AllArgsConstructor;
 
 @Service
-@AllArgsConstructor
+// @AllArgsConstructor
 public class TodoService {
 
     // @Autowired
     private ITodoRepository todoRepository;
 
-    // public TodoService(@Qualifier("inMemoryTodoRepository") ITodoRepository todoRepository) {
-    //     this.todoRepository = todoRepository;
-    // }
+    public TodoService(@Qualifier("inMemoryTodoRepository") ITodoRepository todoRepository) {
+        this.todoRepository = todoRepository;
+    }
 
     public List<Todo> getAllTodos() {
         // Implement the logic to retrieve all todos from the repository
