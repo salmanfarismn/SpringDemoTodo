@@ -7,4 +7,5 @@ import com.example.demo.schema.Todo;
 
 public interface ITodoRepository {
     List<Todo> getAllTodos();
+    Todo save(Integer todoId, String todoContent);
 }

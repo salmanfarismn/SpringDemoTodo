@@ -8,7 +8,7 @@ import lombok.Setter;
 @Setter
 @AllArgsConstructor
 public class Todo {
-    String id;
-    String content;
+    private Integer id;
+    private String content;
 
 }
